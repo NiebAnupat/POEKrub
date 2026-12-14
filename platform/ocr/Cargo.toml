@@ -1,0 +1,10 @@
+[package]
+name = "poekrub-platform-ocr"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+poekrub-platform-capture = { path = "../capture" }
+serde.workspace = true
+thiserror.workspace = true

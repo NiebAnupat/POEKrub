@@ -1,0 +1,29 @@
+[package]
+name = "poekrub-app"
+version.workspace = true
+edition.workspace = true
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+poekrub-evaluation = { path = "../core/evaluation" }
+poekrub-log-watcher = { path = "../core/log-watcher" }
+poekrub-matcher = { path = "../core/matcher" }
+poekrub-parser = { path = "../core/parser" }
+poekrub-platform-capture = { path = "../platform/capture" }
+poekrub-platform-clipboard = { path = "../platform/clipboard" }
+poekrub-platform-hotkeys = { path = "../platform/hotkeys" }
+poekrub-platform-input = { path = "../platform/input" }
+poekrub-platform-ocr = { path = "../platform/ocr" }
+poekrub-platform-windowing = { path = "../platform/windowing" }
+poekrub-pricing = { path = "../core/pricing" }
+poekrub-trade-client = { path = "../core/trade-client" }
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tokio.workspace = true
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]

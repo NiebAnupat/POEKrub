@@ -1,0 +1,5 @@
+/* POEKrub Overlay Bridge styles (reserved for status indicator) */
+.poekrub-bridge-badge {
+    color: #f59e0b;
+    font-weight: 600;
+}

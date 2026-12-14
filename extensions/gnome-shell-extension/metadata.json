@@ -1,0 +1,9 @@
+{
+  "uuid": "poekrub-overlay-bridge@poekrub.org",
+  "name": "POEKrub Overlay Bridge",
+  "description": "Reads global pointer coordinates and positions POEKrub overlay popups on Wayland/GNOME.",
+  "shell-version": ["45", "46", "47"],
+  "version": 1,
+  "version-name": "0.1.0",
+  "url": "https://github.com/anupat/POEKrub"
+}

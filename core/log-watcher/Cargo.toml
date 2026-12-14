@@ -1,0 +1,10 @@
+[package]
+name = "poekrub-log-watcher"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+poekrub-parser = { path = "../parser" }
+regex.workspace = true
+serde.workspace = true
+thiserror.workspace = true

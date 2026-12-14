@@ -1,0 +1,39 @@
+[workspace]
+resolver = "2"
+members = [
+    "core/parser",
+    "core/matcher",
+    "core/trade-client",
+    "core/pricing",
+    "core/evaluation",
+    "core/log-watcher",
+    "platform/input",
+    "platform/hotkeys",
+    "platform/clipboard",
+    "platform/windowing",
+    "platform/capture",
+    "platform/ocr",
+    "src-tauri",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["POEKrub Contributors"]
+repository = "https://github.com/anupat/POEKrub-Source"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+tokio = { version = "1.43", features = ["full"] }
+async-trait = "0.1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+regex = "1.11"
+chrono = { version = "0.4", features = ["serde"] }
+base64 = "0.22"
+flate2 = "1.0"
+quick-xml = "0.37"
+urlencoding = "2.1"

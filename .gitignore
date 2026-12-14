@@ -1,0 +1,29 @@
+# Build artifacts
+/target/
+dist/
+build/
+out/
+
+# Node / UI
+node_modules/
+ui/dist/
+ui/.vite/
+*.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Graphify & editor
+graphify-out/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local runtime DBs & bundles
+*.sqlite
+*.db
+data/bundle/

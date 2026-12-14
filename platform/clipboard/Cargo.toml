@@ -1,0 +1,8 @@
+[package]
+name = "poekrub-platform-clipboard"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+thiserror.workspace = true
